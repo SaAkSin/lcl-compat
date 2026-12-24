@@ -1,0 +1,11 @@
+{
+  "name": "saaksin/lcl-compat",
+  "license": "MIT",
+  "compiler": "3.2.4",
+  "units": [
+    "src"
+  ],
+  "packages": [
+    "packages/LclCompat.dpk"
+  ]
+}

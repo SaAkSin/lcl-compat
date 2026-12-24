@@ -1,0 +1,13 @@
+package LclCompat;
+
+{$DESCRIPTION 'Names of the LCL on top of the VCL, for components from Lazarus'}
+
+requires
+  rtl,
+  vcl;
+
+contains
+  LCLIntf in '../src/lclintf.pas',
+  LCLType in '../src/lcltype.pas';
+
+end.
